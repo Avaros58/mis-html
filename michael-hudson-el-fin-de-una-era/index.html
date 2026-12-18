@@ -37,6 +37,9 @@ html[data-scale="150"] .layout,html[data-scale="175"] .layout,html[data-scale="2
 @media(max-width:400px){.hero-meta{grid-template-columns:1fr}.toc ol,html[data-scale="150"] .toc ol,html[data-scale="175"] .toc ol,html[data-scale="200"] .toc ol{grid-template-columns:1fr}.hero h1{font-size:2rem}.tools button.print{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{ :root{font-size:11pt!important}body{background:white;color:#111;line-height:1.5}.toolbar,.toc,.zoomhint,.lightbox,.skip,.hero-links{display:none!important}.hero{background:white;color:#111;padding:0 0 16px;border-bottom:1px solid #777;break-after:page}.hero-inner{display:block;max-width:100%}.cover{max-width:80mm;margin:0 auto 15px;box-shadow:none}.hero h1,.hero h2,.hero .lead,.kicker,.hero-meta,.hero-meta dt,.hero-meta dd{color:#111}.hero h1,.hero h2{text-align:center}.hero-meta{border-color:#aaa}.layout{display:block;max-width:none;padding:0}.article{max-width:none}.chapter{margin-bottom:18pt;padding-bottom:15pt}.chapter h2,.chapter h3,.appendix h2{break-after:avoid}.figure{break-inside:avoid}.figure img{max-height:145mm;object-fit:contain}.scope,.callout,.mini-grid>div{background:white;border:1px solid #888}.footer{background:white;color:#111}.footer b,.footer a{color:#111}.data-table th{background:white;color:#111;border-top:1px solid #777}.flow .step{background:white;border:1px solid #777}.passages a{border:0;padding:0 2px;background:white;color:#333}a{color:#333;text-decoration:none}}
+.collection-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0!important;list-style:none;margin:1.15rem 0 0}.collection-list li{margin:0;padding:0}.collection-list a{height:100%;display:flex;flex-direction:column;justify-content:center;gap:4px;text-decoration:none;background:#fffdf9;border:1px solid var(--line);border-left:3px solid var(--copper);padding:.9rem 1rem;color:#203b49;line-height:1.4}.collection-list a b{font-size:.98rem}.collection-list a span{font:500 .73rem/1.5 system-ui,sans-serif;color:var(--muted)}.collection-list a:hover{background:#eee5d9}
+@media(max-width:730px){.collection-list{grid-template-columns:1fr}}
+@media print{.collection-list{display:block}.collection-list li{margin:.5rem 0}.collection-list a{background:white;border-color:#aaa}}
 </style>
 </head>
 <body>
@@ -73,7 +76,7 @@ html[data-scale="150"] .layout,html[data-scale="175"] .layout,html[data-scale="2
 <li><a href="#c9">09 · Bloques económicos y Europa</a></li>
 <li><a href="#sintesis">Síntesis y previsiones</a></li>
 </ol>
-<div class="minor"><ol><li><a href="#fuentes">Referencias del entrevistado</a></li><li><a href="#notas">Notas documentales</a></li><li><a href="#documentacion">Documentación de la entrevista</a></li></ol></div>
+<div class="minor"><ol><li><a href="#fuentes">Referencias del entrevistado</a></li><li><a href="#notas">Notas documentales</a></li><li><a href="#documentacion">Documentación de la entrevista</a></li><li><a href="#coleccion">Otros cuadernos de Hudson</a></li></ol></div>
 </aside>
 <main class="article" id="contenido">
 <div class="scope"><strong>Criterio de edición</strong><p>El documento expone las ideas, los mecanismos y las previsiones de Michael Hudson tal como aparecen en la entrevista. No constituye una verificación de sus afirmaciones ni una evaluación crítica de su posición. Las interpretaciones sobre las intenciones de gobiernos y empresas se atribuyen al entrevistado; se distingue, cuando procede, la aportación de Glenn Diesen. Las figuras son reconstrucciones conceptuales e ilustraciones generadas para este cuaderno, no pruebas empíricas. Las marcas temporales remiten a la edición española.</p></div>
@@ -274,6 +277,7 @@ html[data-scale="150"] .layout,html[data-scale="175"] .layout,html[data-scale="2
 </ul>
 <p>Redacción y diseño: reconstrucción documental para el Proyecto Geopolítica–Economía, diciembre de 2026. Las seis imágenes se elaboraron para esta monografía y sus leyendas explican su función ilustrativa.</p>
 </section>
+<section class="appendix" id="coleccion"><h2>Otros cuadernos sobre Michael Hudson</h2><p>Continuar la lectura en la colección de Geopolítica–Economía.</p><ul class="collection-list"><li><a href="https://avaros58.github.io/mis-html/Geopolitica-EconomiaSuperimperialismo/"><b>Super Imperialismo ↗</b><span>Informe editorial sobre el poder monetario y financiero estadounidense.</span></a></li><li><a href="https://avaros58.github.io/mis-html/Glenn%20Diesen/Michael%20Hudson/"><b>Europa bajo influencia ↗</b><span>Energía, rentas y soberanía económica.</span></a></li><li><a href="https://avaros58.github.io/mis-html/michael-hudson-dominio-geoeconomico/"><b>Dominio geoeconómico de Estados Unidos ↗</b><span>Energía, tecnología, transporte y dólar.</span></a></li><li><a href="https://avaros58.github.io/mis-html/Michael%20Hudson%20Deuda%20y%20finanzas/"><b>Cinco mil años de deuda ↗</b><span>Historia de la deuda, la banca y la financiarización.</span></a></li></ul></section>
 </main>
 </div>
 <footer class="footer"><b>Geopolítica–Economía</b><br>Monografía documental · Michael Hudson · 18.12.2026<br><a href="#inicio">Volver a la portada</a></footer>
