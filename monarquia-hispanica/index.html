@@ -16,19 +16,19 @@
   <meta property="og:title" content="La Monarquía Hispánica de los Austrias">
   <meta property="og:description" content="Estructura, legitimidad y proyección: informe visual con diagramas, cronología, mapas conceptuales y PDF descargable.">
   <meta property="og:url" content="https://avaros58.github.io/mis-html/monarquia-hispanica/">
-  <meta property="og:image" content="https://avaros58.github.io/mis-html/monarquia-hispanica/portada-redes.jpg">
-  <meta property="og:image:secure_url" content="https://avaros58.github.io/mis-html/monarquia-hispanica/portada-redes.jpg">
+  <meta property="og:image" content="https://avaros58.github.io/mis-html/monarquia-hispanica/recursos-visuales/Portada_Monarquia_Hispanica_0.2.jpg">
+  <meta property="og:image:secure_url" content="https://avaros58.github.io/mis-html/monarquia-hispanica/recursos-visuales/Portada_Monarquia_Hispanica_0.2.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Portada del informe La Monarquía Hispánica de los Austrias">
+  <meta property="og:image:alt" content="Portada de La Monarquía Hispánica de los Austrias: escena simbólica con cámara cortesana, cartografía, esfera armilar y evocación de El Escorial y la navegación atlántica.">
 
   <!-- Twitter Card / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="La Monarquía Hispánica de los Austrias">
   <meta name="twitter:description" content="Informe visual sobre su estructura, legitimidad, gobierno, expansión y legado.">
-  <meta name="twitter:image" content="https://avaros58.github.io/mis-html/monarquia-hispanica/portada-redes.jpg">
-  <meta name="twitter:image:alt" content="Portada del informe La Monarquía Hispánica de los Austrias">
+  <meta name="twitter:image" content="https://avaros58.github.io/mis-html/monarquia-hispanica/recursos-visuales/Portada_Monarquia_Hispanica_0.2.jpg">
+  <meta name="twitter:image:alt" content="Portada de La Monarquía Hispánica de los Austrias: escena simbólica con cámara cortesana, cartografía, esfera armilar y evocación de El Escorial y la navegación atlántica.">
 
   <style>
     :root{
@@ -74,7 +74,7 @@
       border-bottom:3px solid var(--gold);
       backdrop-filter:blur(12px);
     }
-    .header-inner{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .header-inner{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:.65rem 1rem;flex-wrap:wrap;padding:.45rem 0}.header-inner>*{min-width:0}
     .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.02em}
     .brand-mark{width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.28);border-radius:50%;color:var(--gold-soft);font-size:1.35rem}
     .header-actions{display:flex;gap:.55rem;flex-wrap:wrap}
@@ -82,7 +82,7 @@
     .header-link:hover,.header-link:focus-visible{background:#fff;color:var(--burgundy-dark)}
 
     .hero{padding:clamp(2.6rem,6vw,5rem) 0 3rem}
-    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+    .hero-grid{display:grid;grid-template-columns:1fr;gap:clamp(1.3rem,3vw,2.2rem);align-items:start}
     .kicker{margin:0 0 .75rem;color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:.82rem}
     h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.13;color:var(--burgundy-dark)}
     h1{font-size:clamp(2.65rem,6vw,5.35rem);margin:.1rem 0 1rem;letter-spacing:-.035em}
@@ -95,10 +95,10 @@
     .btn-primary:hover{background:var(--burgundy-dark)}
     .btn-gold{background:var(--gold);color:#261b15}
     .btn-light{background:rgba(255,255,255,.66);border-color:var(--line);color:var(--burgundy-dark)}
-    .hero-figure{position:relative}
+    .hero-figure{position:relative;margin:0;max-width:none}
     .hero-figure a{display:block;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(111,29,42,.16)}
     .hero-figure img{aspect-ratio:1200/630;object-fit:cover;width:100%}
-    .hero-figure::after{content:"1200 × 630 · imagen para redes";position:absolute;right:1rem;bottom:-1rem;background:var(--burgundy-dark);color:white;padding:.38rem .7rem;border-radius:999px;font-size:.76rem;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+    .hero-figure figcaption{font-size:.82rem;color:var(--muted);margin:.65rem 0 0;overflow-wrap:anywhere}
 
     .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
     .stat{background:rgba(255,253,248,.75);border:1px solid var(--line);border-radius:16px;padding:1rem;text-align:center}
@@ -190,8 +190,9 @@
     .conclusion::after{content:"✦";position:absolute;right:1.2rem;bottom:-1.5rem;font-size:7rem;color:rgba(255,255,255,.08)}
     .conclusion h3{color:#fff;margin-top:0;font-size:1.55rem}
 
-    .video-frame{position:relative;aspect-ratio:16/9;background:#1d1114;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
-    .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .video-direct{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.3rem 1.5rem;margin:1.8rem 0;background:#f8f0e2;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:16px;min-width:0}
+    .video-direct>div{flex:1 1 250px;min-width:0}.video-direct h3{margin:0 0 .45rem}.video-direct p{color:var(--muted);margin:0}.video-direct .btn{max-width:100%;overflow-wrap:anywhere}
+    @media(max-width:650px){.video-direct{padding:.65rem;gap:.7rem}.video-direct>div{flex-basis:100%}.video-direct .btn{display:block;width:100%;text-align:center;line-height:1.25;border-radius:12px;padding:.55rem .3rem}}
     .resource-card{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem}
     .resource-card .btn{margin-top:auto}
 
@@ -206,7 +207,7 @@
 
     @media (max-width:900px){
       .hero-grid{grid-template-columns:1fr}
-      .hero-figure{max-width:760px}
+      .hero-figure{max-width:none}
       .stats{grid-template-columns:repeat(2,1fr)}
       .grid-4{grid-template-columns:repeat(2,1fr)}
       .grid-3{grid-template-columns:1fr}
@@ -226,11 +227,41 @@
       .tab-stage{padding:1rem}
       .bar-row{grid-template-columns:1fr}
       .bar-grade{text-align:left}
-      .hero-figure::after{font-size:.68rem;right:.4rem}
     }
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade-in{animation:none}.btn{transition:none}}
-    @media print{.site-header,.tablist,.actions,.video-frame,.back-top{display:none!important}.tab-panel[hidden]{display:block!important}.tabs-shell{box-shadow:none}.tab-placeholder{display:none}body{background:white}}
+    @media print{.site-header,.tablist,.actions,.video-direct,.back-top{display:none!important}.tab-panel[hidden]{display:block!important}.tabs-shell{box-shadow:none}.tab-placeholder{display:none}body{background:white}}
+  
+    /* Revisión visual 0.1. Las reproducciones se muestran completas. */
+    .art-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:1.4rem 0 1.8rem;align-items:start}
+    .historic-art{margin:1.4rem auto 1.8rem;max-width:900px;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0}
+    .art-pair .historic-art{margin:0;max-width:none}
+    .historic-art .art-image{display:flex;justify-content:center;align-items:center;background:#e9dfca;overflow:hidden;border-bottom:1px solid var(--line);text-decoration:none}
+    .historic-art img{width:100%;height:auto;object-fit:contain;max-height:650px}
+    .art-pair .historic-art img{width:100%;height:clamp(280px,35vw,470px);object-fit:contain}
+    .historic-art figcaption{padding:1rem 1.15rem;font-size:.95rem;line-height:1.55;overflow-wrap:anywhere}
+    .art-title{display:block;color:var(--burgundy-dark);font-family:Georgia,"Times New Roman",serif;font-size:1.2rem;font-weight:700;line-height:1.25;margin:0 0 .25rem}
+    .art-meta{display:block;color:var(--muted);font-size:.84rem;margin-bottom:.6rem}
+    .art-detail{margin:0 0 .6rem}
+    .art-credit{font-size:.82rem;color:var(--muted);margin:0}
+    .art-credit a,.bib-detail a{color:var(--burgundy-dark);text-decoration:underline;text-underline-offset:.18em}
+    .art-image:focus-visible,.art-credit a:focus-visible,.bib-detail a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+    .bib-detail{display:block;margin:.45rem 0;line-height:1.5;font-size:.87rem;color:var(--muted)}
+    .book-note{display:block;color:var(--muted);padding:.8rem 1rem;border-left:3px solid var(--gold);background:#faf5ea;margin:1rem 0}
+    .reading-control{display:flex;align-items:center;justify-content:space-between;gap:.4em .65em;padding:.35em .6em;color:#fff4db;font-size:.95rem;font-weight:700;flex-wrap:wrap;min-width:0;max-width:100%;border:1px solid #d5ab64;background:rgba(255,255,255,.09);border-radius:12px}.reading-control label{line-height:1.2;overflow-wrap:anywhere}
+    .reading-control select{font:inherit;color:var(--burgundy-dark);padding:.32em .45em;background:#fff9ef;border:1px solid #d5ab64;border-radius:8px;min-height:40px;max-width:100%;min-width:0}.reading-control select:focus-visible{outline:3px solid #ffdb91;outline-offset:3px}
+    .reading-control[hidden]{display:none}
+    .tab-panel,.hero-grid>*,.card,.tab-stage{min-width:0}
+    html[data-reading="large"] h1,html[data-reading="large"] h2,html[data-reading="large"] h3,html[data-reading="large"] .card,html[data-reading="large"] .resources,html[data-reading="large"] .stat{overflow-wrap:anywhere}
+    html[data-reading="large"] .site-header{position:static}@media(min-width:1050px){html[data-reading="large"] .site-header{position:sticky}}
+    html[data-reading="large"] .hero-grid,html[data-reading="large"] .grid-4,html[data-reading="large"] .grid-3{grid-template-columns:1fr}
+    html[data-reading="large"] .grid-2,html[data-reading="large"] .art-pair{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+    @media(max-width:650px){.art-pair{grid-template-columns:1fr}.art-pair .historic-art img{height:auto;max-height:510px}.historic-art figcaption{padding:.85rem}.reading-control{order:-1;flex:1 1 100%;justify-content:space-between}.header-inner{flex-wrap:wrap}.header-actions{min-width:0}.header-link{max-width:100%;overflow-wrap:anywhere}}
+    @media(max-width:650px){.bib-table{overflow:visible}.bib-table table,.bib-table tbody,.bib-table tr,.bib-table td{display:block;width:100%;min-width:0}.bib-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.bib-table tbody tr{padding:.75rem;border-bottom:1px solid var(--line);min-width:0}.bib-table tbody td{padding:.3rem .25rem;border:0;min-width:0;overflow-wrap:anywhere}.bib-table tbody td+td{border-top:1px solid var(--line);padding-top:.6rem}}
+    @media print{.reading-control{display:none!important}.art-pair{display:grid;grid-template-columns:1fr 1fr}.historic-art{break-inside:avoid;box-shadow:none}.historic-art img,.art-pair .historic-art img{max-height:275px;height:auto;width:100%;object-fit:contain}.art-credit a{color:inherit}}
+
   </style>
+  <noscript><style>.tab-panel[hidden]{display:block!important}.tablist,.tab-placeholder,.reading-control{display:none!important}.tab-panel{border-bottom:1px solid var(--line)}</style></noscript>
+  <meta name="revision" content="0.3 · 2026-12-21">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -241,6 +272,7 @@
         <span class="brand-mark" aria-hidden="true">♛</span>
         <span>La Monarquía Hispánica</span>
       </a>
+      <div class="reading-control" hidden id="reading-control"><label for="reading-size">Tamaño de letra</label><select id="reading-size" aria-label="Tamaño de letra" ><option value="100">100%</option><option value="125">125%</option><option value="150">150%</option><option value="175">175%</option><option value="200">200%</option></select></div>
       <nav class="header-actions" aria-label="Recursos principales">
         <a class="header-link" href="informe.pdf" target="_blank" rel="noopener">Abrir PDF</a>
         <a class="header-link" href="https://historia-hispanica.rah.es/" target="_blank" rel="noopener noreferrer">Historia Hispánica</a>
@@ -253,6 +285,12 @@
     <section class="hero" aria-labelledby="titulo-principal">
       <div class="container">
         <div class="hero-grid">
+          <figure class="hero-figure">
+            <a href="recursos-visuales/Portada_Monarquia_Hispanica_0.2.jpg" target="_blank" rel="noopener" aria-label="Abrir la portada social a tamaño completo">
+              <img src="recursos-visuales/Portada_Monarquia_Hispanica_0.2.jpg" width="1200" height="630" alt="Portada de La Monarquía Hispánica de los Austrias: escena simbólica con cámara cortesana, cartografía, esfera armilar y evocación de El Escorial y la navegación atlántica.">
+            </a>
+            <figcaption>Ilustración editorial generada con IA. Composición simbólica, no vista histórica documental.</figcaption>
+          </figure>
           <div>
             <p class="kicker">Informe de síntesis · Siglos XVI y XVII</p>
             <h1 id="titulo-principal">La Monarquía Hispánica de los Austrias</h1>
@@ -265,11 +303,6 @@
               <button class="btn btn-light" type="button" data-open-tab="panorama"><span aria-hidden="true">⌄</span> Explorar el contenido</button>
             </div>
           </div>
-          <figure class="hero-figure">
-            <a href="portada-redes.jpg" target="_blank" rel="noopener" aria-label="Abrir la portada social a tamaño completo">
-              <img src="portada-redes.jpg" width="1200" height="630" alt="Portada del informe La Monarquía Hispánica de los Austrias">
-            </a>
-          </figure>
         </div>
 
         <div class="stats" aria-label="Datos básicos del proyecto">
@@ -351,6 +384,7 @@
                 </div>
               </div>
 
+              <figure class="historic-art" id="art-escorial"><a class="art-image" href="recursos-visuales/escorial.webp" target="_blank" rel="noopener" aria-label="Ampliar Perspectiva general del monasterio de San Lorenzo de El Escorial"><img src="recursos-visuales/escorial.webp" width="1800" height="1195" alt="Grabado arquitectónico panorámico del conjunto de El Escorial, con patios, fachadas y basílica en perspectiva." loading="lazy" decoding="async"></a><figcaption><span class="art-title">Perspectiva general del monasterio de San Lorenzo de El Escorial</span><span class="art-meta">Pedro Perret, a partir de Juan de Herrera · 1587</span><p class="art-detail">La arquitectura del Escorial ofrece una expresión material de la centralidad de la corte, el patronazgo regio y la dimensión religiosa de la Monarquía. El grabado representa el edificio, no las fronteras de sus jurisdicciones.</p><p class="art-credit">Museo Nacional del Prado · reproducción Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Pedro_Perret_-_General_perspective_of_the_Monastery_of_San_Lorenzo_de_El_Escorial.jpg" target="_blank" rel="noopener noreferrer">Ficha y procedencia</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener noreferrer">Dominio público (indicación de la ficha)</a>.</p></figcaption></figure>
               <div class="table-wrap">
                 <table>
                   <thead><tr><th>Espacio</th><th>Rasgo institucional</th><th>Vínculo con la Corona</th><th>Tensión principal</th></tr></thead>
@@ -373,6 +407,7 @@
               <h2>Del monarca guerrero al gobierno de los papeles</h2>
               <p class="panel-lede">Carlos V y Felipe II compartieron la obligación de preservar una herencia compleja, pero representaron dos estilos de ejercicio del poder: movilidad, presencia militar y negociación directa en el primero; consulta, despacho y control documental en el segundo.</p>
 
+              <div class="art-pair" aria-label="Dos representaciones de la autoridad regia"><figure class="historic-art" id="art-carlos-v"><a class="art-image" href="recursos-visuales/carlos-v.webp" target="_blank" rel="noopener" aria-label="Ampliar Carlos V a caballo en Mühlberg"><img src="recursos-visuales/carlos-v.webp" width="1178" height="1400" alt="Retrato ecuestre de Carlos V con armadura, a caballo en un paisaje boscoso." loading="lazy" decoding="async"></a><figcaption><span class="art-title">Carlos V a caballo en Mühlberg</span><span class="art-meta">Tiziano · 1548</span><p class="art-detail">Retrato de representación imperial: la imagen construye una autoridad asociada al mando militar y a la dignidad del monarca; no es una fotografía de la batalla.</p><p class="art-credit">Museo Nacional del Prado · reproducción Web Gallery of Art / Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Titian_-_Emperor_Charles_V_at_M%C3%BChlberg_-_WGA22965.jpg" target="_blank" rel="noopener noreferrer">Ficha y procedencia</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener noreferrer">Dominio público (indicación de la ficha)</a>.</p></figcaption></figure><figure class="historic-art" id="art-felipe-ii"><a class="art-image" href="recursos-visuales/felipe-ii.webp" target="_blank" rel="noopener" aria-label="Ampliar Felipe II"><img src="recursos-visuales/felipe-ii.webp" width="1497" height="1800" alt="Retrato de Felipe II de tres cuartos con vestimenta negra, sombrero y rosario." loading="lazy" decoding="async"></a><figcaption><span class="art-title">Felipe II</span><span class="art-meta">Sofonisba Anguissola · 1565; modificado en 1573</span><p class="art-detail">La sobriedad de la representación cortesana permite contrastar dos formas de presentar visualmente la autoridad regia, sin reducir a ellas sus respectivos gobiernos.</p><p class="art-credit">Museo Nacional del Prado · reproducción Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Felipe_II_por_Sofonisba_Anguissola,_1573.jpg" target="_blank" rel="noopener noreferrer">Ficha y procedencia</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener noreferrer">Dominio público (indicación de la ficha)</a>.</p></figcaption></figure></div>
               <div class="diagram" aria-label="Flujo de gobierno de la Monarquía Hispánica">
                 <div class="flow">
                   <div class="flow-box"><strong>Rey</strong><br><small>decisión y arbitraje</small></div><div class="flow-arrow">→</div>
@@ -413,6 +448,7 @@
                 <article class="card"><div class="icon">◉</div><h3>Indias</h3><p>Incorporación territorial, gobierno a distancia y creación de un orden jurídico específico.</p></article>
               </div>
 
+              <figure class="historic-art" id="art-sevilla"><a class="art-image" href="recursos-visuales/sevilla.webp" target="_blank" rel="noopener" aria-label="Ampliar Vista de Sevilla"><img src="recursos-visuales/sevilla.webp" width="1800" height="426" alt="Vista panorámica histórica de Sevilla junto al Guadalquivir, con edificios, murallas y embarcaciones." loading="lazy" decoding="async"></a><figcaption><span class="art-title">Vista de Sevilla</span><span class="art-meta">Georg Braun y Frans Hogenberg · Civitates Orbis Terrarum, vol. I (1572), edición de 1582</span><p class="art-detail">El panorama urbano permite situar el espacio fluvial y mercantil de la Sevilla del siglo XVI dentro de las comunicaciones atlánticas. Es una vista de época, no un plano a escala.</p><p class="art-credit">Universitätsbibliothek Heidelberg · reproducción Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Braun_Sevilla_UBHD.jpg" target="_blank" rel="noopener noreferrer">Ficha y procedencia</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener noreferrer">Dominio público (indicación de la ficha)</a>.</p></figcaption></figure>
               <h3>Intensidad cualitativa de los grandes desafíos</h3>
               <div class="bars" aria-label="Gráfico cualitativo de desafíos">
                 <div class="bar-row"><span class="bar-label">Dispersión territorial</span><div class="bar-track"><div class="bar-fill" style="--w:94%"></div></div><span class="bar-grade">Muy alta</span></div>
@@ -428,6 +464,7 @@
                 <article class="card"><h3>Portugal y Flandes</h3><p><strong>Portugal</strong> ilustra una incorporación negociada que conservó leyes, moneda, administración y espacio imperial propios. <strong>Flandes</strong> muestra los límites del modelo cuando confluyeron privilegios territoriales, presión fiscal, distancia y fractura confesional.</p></article>
               </div>
 
+              <figure class="historic-art" id="art-breda"><a class="art-image" href="recursos-visuales/breda.webp" target="_blank" rel="noopener" aria-label="Ampliar La rendición de Breda (Las lanzas)"><img src="recursos-visuales/breda.webp" width="1800" height="1484" alt="Pintura de la rendición de Breda: los dos comandantes se encuentran en primer plano ante grupos de soldados." loading="lazy" decoding="async"></a><figcaption><span class="art-title">La rendición de Breda (Las lanzas)</span><span class="art-meta">Diego Velázquez · 1634–1635</span><p class="art-detail">Pintada aproximadamente una década después de la capitulación de 1625, constituye una elaboración artística de la memoria política y militar de Flandes, no un registro directo de lo ocurrido.</p><p class="art-credit">Museo Nacional del Prado · reproducción Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg" target="_blank" rel="noopener noreferrer">Ficha y procedencia</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" target="_blank" rel="noopener noreferrer">Dominio público (indicación de la ficha)</a>.</p></figcaption></figure>
               <details><summary>Hacienda y crédito</summary><div class="details-body"><p>Las empresas militares superaban los ingresos ordinarios. La Corona recurrió a servicios votados, impuestos castellanos, metales americanos y crédito de banqueros. La capacidad de movilización fue extraordinaria, pero también lo fueron el endeudamiento, los retrasos y las suspensiones de pagos.</p></div></details>
               <details><summary>Ejército y transformación militar</summary><div class="details-body"><p>La profesionalización de los Tercios, la difusión de armas de fuego, la logística y las fortificaciones reforzaron la capacidad militar. A cambio, la defensa permanente elevó los costes y vinculó estrechamente guerra, fiscalidad y administración.</p></div></details>
             </section>
@@ -484,10 +521,10 @@
               <p class="panel-lede">Los archivos propios emplean rutas relativas y funcionan tanto en local como en GitHub Pages. El portal Historia Hispánica se abre, por seguridad y compatibilidad, en una pestaña nueva.</p>
 
               <div class="grid-4">
-                <article class="card resource-card"><div class="icon">▣</div><h3>Informe en PDF</h3><p>Versión completa, maquetada en A4 y preparada para lectura o descarga.</p><a class="btn btn-primary" href="informe.pdf" target="_blank" rel="noopener">Abrir informe.pdf</a></article>
+                <article class="card resource-card"><div class="icon">▣</div><h3>Informe en PDF</h3><p>Informe original de julio de 2026, maquetado en A4 y conservado sin cambios; las nuevas láminas se encuentran en el HTML.</p><a class="btn btn-primary" href="informe.pdf" target="_blank" rel="noopener">Abrir informe.pdf</a></article>
                 <article class="card resource-card"><div class="icon">⌖</div><h3>Historia Hispánica</h3><p>Portal de la Real Academia de la Historia para consultar personajes, hechos, lugares, cronologías y relaciones históricas mediante un mapa interactivo.</p><a class="btn btn-primary" href="https://historia-hispanica.rah.es/" target="_blank" rel="noopener noreferrer">Abrir el portal</a></article>
-                <article class="card resource-card"><div class="icon">▧</div><h3>Portada para redes</h3><p>Imagen JPG de 1200 × 630 píxeles, optimizada para Facebook, LinkedIn y X.</p><a class="btn btn-light" href="portada-redes.jpg" target="_blank" rel="noopener">Abrir portada-redes.jpg</a></article>
-                <article class="card resource-card"><div class="icon">▶</div><h3>Vídeo relacionado</h3><p>Acceso directo a YouTube en una pestaña nueva, disponible aunque el reproductor incrustado se bloquee.</p><a class="btn btn-gold" href="https://youtu.be/WfqL1mB1SXQ?si=PFnucbgJBWGct1pD" target="_blank" rel="noopener noreferrer">Ver vídeo en YouTube</a></article>
+                <article class="card resource-card"><div class="icon">▧</div><h3>Portada para redes</h3><p>Nueva ilustración editorial con el título del informe, en JPG de 1200 × 630 píxeles para compartir.</p><a class="btn btn-light" href="recursos-visuales/Portada_Monarquia_Hispanica_0.2.jpg" target="_blank" rel="noopener">Abrir la nueva portada</a></article>
+                <article class="card resource-card"><div class="icon">▶</div><h3>Vídeo relacionado</h3><p>Abre el vídeo original directamente en YouTube, en una nueva pestaña.</p><a class="btn btn-gold" href="https://youtu.be/WfqL1mB1SXQ?si=PFnucbgJBWGct1pD" target="_blank" rel="noopener noreferrer">Ver vídeo en YouTube</a></article>
               </div>
 
               <details>
@@ -508,20 +545,20 @@
                 </div>
               </details>
 
-              <h3 style="margin-top:1.8rem">Reproductor incrustado</h3>
-              <div class="video-frame">
-                <iframe src="https://www.youtube-nocookie.com/embed/WfqL1mB1SXQ" title="Vídeo relacionado con la Monarquía Hispánica" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-              </div>
-              <div class="actions"><a class="btn btn-primary" href="https://youtu.be/WfqL1mB1SXQ?si=PFnucbgJBWGct1pD" target="_blank" rel="noopener noreferrer">Ver vídeo en YouTube</a></div>
+              <aside class="video-direct" aria-label="Vídeo relacionado">
+                <div><h3>Vídeo</h3><p>Se abre en YouTube, sin reproductor incrustado.</p></div>
+                <a class="btn btn-primary" href="https://youtu.be/WfqL1mB1SXQ?si=PFnucbgJBWGct1pD" target="_blank" rel="noopener noreferrer">Ver en YouTube</a>
+              </aside>
 
               <h3>Obras de base</h3>
-              <div class="table-wrap">
+              <p class="book-note">Informe de lectura independiente y de síntesis. Las referencias corresponden a las tres obras declaradas en la edición de julio de 2026; los enlaces permiten consultar o adquirir las ediciones originales. La revisión de diciembre completa las fichas y no sustituye los libros ni acredita un nuevo cotejo integral.</p>
+              <div class="table-wrap bib-table">
                 <table>
                   <thead><tr><th>Obra</th><th>Aportación principal a la síntesis</th></tr></thead>
                   <tbody>
-                    <tr><td><em>Autoridad, poder y jurisdicción en la Monarquía Hispánica</em></td><td>Fundamentos jurídicos y filosóficos, Escuela de Salamanca, estatuto del indígena, pactismo, servicio y diplomacia.</td></tr>
-                    <tr><td><em>El pensamiento político del Emperador</em></td><td>Ideario de Carlos V, legitimidad de su acceso, revuelta comunera y erasmismo cortesano.</td></tr>
-                    <tr><td><em>La configuración de la Monarquía Hispánica</em></td><td>Corte, consejos, Cortes, ejército, hacienda, Indias, religión, Portugal, Flandes y proyección cultural.</td></tr>
+                    <tr><td><em>Autoridad, poder y jurisdicción en la Monarquía Hispánica</em><span class="bib-detail">Consuelo Martínez-Sicluna y Sepúlveda (dir.). Madrid: Dykinson, 2020. ISBN 978-84-1324-722-9.<br><a href="https://www.dykinson.com/libros/autoridad-poder-y-jurisdiccion-en-la-monarquia-hispanica-9788413247229/" target="_blank" rel="noopener noreferrer">Ficha editorial · adquisición</a></span></td><td>Fundamentos jurídicos y filosóficos, Escuela de Salamanca, estatuto del indígena, pactismo, servicio y diplomacia.</td></tr>
+                    <tr><td><em>El pensamiento político del Emperador</em><span class="bib-detail">Consuelo Martínez-Sicluna y Sepúlveda. Madrid: Dykinson, 2017. ISBN 978-84-9148-386-1.<br><a href="https://www.bookish.org/libro/el-pensamiento-politico-del-emperador/9788491483861/1207099" target="_blank" rel="noopener noreferrer">Ficha de librería · adquisición</a> · <a href="https://www.digitaliapublishing.com/a/50729/el-pensamiento-politico-del-emperador" target="_blank" rel="noopener noreferrer">Ficha bibliográfica</a></span></td><td>Ideario de Carlos V, legitimidad de su acceso, revuelta comunera y erasmismo cortesano.</td></tr>
+                    <tr><td><em>La configuración de la Monarquía Hispánica</em><span class="bib-detail">Consuelo Martínez-Sicluna y Sepúlveda y José María Carabante Muntada (eds.). Madrid: Dykinson, 2023. ISBN 978-84-1170-160-0.<br><a href="https://www.dykinson.com/libros/la-configuracion-de-la-monarquia-hispanica-9788411701600/" target="_blank" rel="noopener noreferrer">Ficha editorial · adquisición</a></span></td><td>Corte, consejos, Cortes, ejército, hacienda, Indias, religión, Portugal, Flandes y proyección cultural.</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -536,7 +573,7 @@
     <div class="container footer-grid">
       <div>
         <div class="footer-title">La Monarquía Hispánica de los Austrias</div>
-        <p class="footer-note">Proyecto visual basado en el informe de síntesis. Las barras del apartado de expansión son cualitativas y no constituyen datos estadísticos.</p>
+        <p class="footer-note">Proyecto visual basado en el informe de síntesis de julio de 2026 · revisión visual y bibliográfica de diciembre de 2026 · revisión 0.3. Las barras del apartado de expansión son cualitativas y no constituyen datos estadísticos.</p>
       </div>
       <a class="back-top" href="#inicio">Volver arriba ↑</a>
     </div>
@@ -593,6 +630,9 @@
       const initial = location.hash.slice(1);
       if (panels.some(panel => panel.id === initial)) activate(initial, false);
     })();
+  </script>
+  <script>
+    (()=>{const box=document.getElementById('reading-control'),select=document.getElementById('reading-size');function set(v){const n=[100,125,150,175,200].includes(+v)?+v:100;select.value=String(n);document.documentElement.style.fontSize=n+'%';document.documentElement.dataset.reading=n>125?'large':'normal';try{localStorage.setItem('monarquia-reading-size',String(n))}catch{}}let val=100;try{val=localStorage.getItem('monarquia-reading-size')||100}catch{}set(val);box.hidden=false;select.addEventListener('change',()=>set(select.value));const states=[];window.addEventListener('beforeprint',()=>{states.length=0;for(const d of document.querySelectorAll('details')){states.push([d,d.open]);d.open=true}});window.addEventListener('afterprint',()=>{for(const [d,open] of states)d.open=open})})();
   </script>
 </body>
 </html>
